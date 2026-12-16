@@ -10,7 +10,7 @@ camera app. It was built during Merry Shipmas Online (December 2026).
 ## How it works
 
 - **Local analysis only** — the photo is analyzed entirely in your browser
-  (brightness, color, aspect). Nothing is uploaded, and no EXIF data is read.
+  (brightness, warmth, colour). Nothing is uploaded, and no EXIF data is read.
 - **Film recipe** — based on the light and color of your shot, it recommends
   a film look to try next time you shoot.
 - **Composition template** — a rule-of-thirds overlay and framing guidance
@@ -24,7 +24,11 @@ camera app. It was built during Merry Shipmas Online (December 2026).
 ## Run it
 
 Open `index.html` in any modern browser — no build step, no server, no
-account. Or use the hosted version once GitHub Pages is enabled.
+account. Or use the hosted version:
+**https://cb8k.github.io/moonlight-film-coach/**
+
+Feedback: [open an issue](https://github.com/cb8k/moonlight-film-coach/issues/new?title=Recipe%20feedback%3A%20)
+with the scene you dropped in and the recipe you expected.
 
 ## Iteration log
 
@@ -34,3 +38,9 @@ account. Or use the hosted version once GitHub Pages is enabled.
   before/after preview, one-tap copy of your result for feedback.
   Prepared while deployment waits for a browser slot; still zero-login,
   zero-upload, single file.
+- **v3 (2026-12-16)** — first live QA pass after GitHub Pages went up:
+  copied results now carry the live link, the page links to a real
+  feedback form (GitHub Issues), unreadable files (e.g. HEIC) explain
+  themselves instead of failing silently, the screening card wraps its
+  composition text instead of truncating it and keeps the previewed
+  recipe look, and share metadata was added.
